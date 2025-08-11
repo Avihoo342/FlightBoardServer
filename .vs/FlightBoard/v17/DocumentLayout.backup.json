@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\FlightBoard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\flightboard.tests\\flightstatustests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:flightboard.tests\\flightstatustests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\flightboard.tests\\flightscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:flightboard.tests\\flightscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\data\\flightdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:data\\flightdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\helpers\\flightstatushelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:helpers\\flightstatushelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\controllers\\flightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:controllers\\flightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\hubs\\flighthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:hubs\\flighthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|c:\\dev\\flightboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E3CA656D-96B1-4AB1-B43A-E717730828F4}|FlightBoard.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\Models\\Flight.cs",
+              "RelativeDocumentMoniker": "Models\\Flight.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\Models\\Flight.cs",
+              "RelativeToolTip": "Models\\Flight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:34:27.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FlightStatusHelper.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\Helpers\\FlightStatusHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\FlightStatusHelper.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\Helpers\\FlightStatusHelper.cs",
+              "RelativeToolTip": "Helpers\\FlightStatusHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T17:45:53.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T17:10:39.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FlightDbContext.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\Data\\FlightDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\FlightDbContext.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\Data\\FlightDbContext.cs",
+              "RelativeToolTip": "Data\\FlightDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T11:38:19.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlightsControllerTests.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\FlightBoard.Tests\\FlightsControllerTests.cs",
+              "RelativeDocumentMoniker": "FlightBoard.Tests\\FlightsControllerTests.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\FlightBoard.Tests\\FlightsControllerTests.cs",
+              "RelativeToolTip": "FlightBoard.Tests\\FlightsControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T18:02:05.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FlightStatusTests.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\FlightBoard.Tests\\FlightStatusTests.cs",
+              "RelativeDocumentMoniker": "FlightBoard.Tests\\FlightStatusTests.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\FlightBoard.Tests\\FlightStatusTests.cs",
+              "RelativeToolTip": "FlightBoard.Tests\\FlightStatusTests.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T17:34:52.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FlightsController.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\Controllers\\FlightsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FlightsController.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\Controllers\\FlightsController.cs",
+              "RelativeToolTip": "Controllers\\FlightsController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwEQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T12:49:15.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FlightHub.cs",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\Hubs\\FlightHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\FlightHub.cs",
+              "ToolTip": "C:\\dev\\FlightBoard\\Hubs\\FlightHub.cs",
+              "RelativeToolTip": "Hubs\\FlightHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:49:58.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\dev\\FlightBoard\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\dev\\FlightBoard\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-14T17:10:37.912Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
